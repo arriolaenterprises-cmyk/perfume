@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Perfumes - Minimalist Fragrance House</title>
+  
+/*  <link rel="stylesheet" href="css/style.css"> */
+
+<style>
+
+/* General Styles */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --accent-color: #b0a495; /* Soft beige/gold */
+    --font-main: 'Helvetica Neue', Arial, sans-serif;
+    --spacing: 2rem;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing) 0;
+    flex: 1;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    border-bottom: 1px solid #eee;
+}
+.logo { font-size: 1.5rem; letter-spacing: 3px; font-weight: bold; }
+.nav-links { list-style: none; display: flex; gap: 2rem; }
+.nav-links a { text-decoration: none; color: var(--text-color); text-transform: uppercase; font-size: 0.9rem; letter-spacing: 1px; }
+.nav-links a:hover { color: var(--accent-color); }
+
+/* Product Grid */
+h1 { text-align: center; margin-bottom: var(--spacing); font-weight: 300; letter-spacing: 2px; }
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+.product-card {
+    text-align: center;
+    padding: 1rem;
+    transition: transform 0.3s ease;
+}
+.product-card:hover { transform: translateY(-5px); }
+.product-img {
+    max-width: 100%;
+    height: 350px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    background-color: #f4f4f4; /* Placeholder color */
+}
+.product-card h3 { font-weight: 400; margin-bottom: 0.5rem; }
+.product-card p { font-size: 0.9rem; color: #777; margin-bottom: 0.5rem; }
+.price { font-weight: bold; letter-spacing: 1px; }
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid #eee;
+    font-size: 0.8rem;
+    margin-top: auto;
+}
+footer a { color: var(--text-color); text-decoration: none; margin: 0 0.5rem; }
+footer a:hover { color: var(--accent-color); }
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .nav-links { gap: 1rem; }
+    .product-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+}
+</style>
+
+
+
+
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">AURA</div>
+            <ul class="nav-links">
+                <li><a href="#l">Products</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Product Showcase -->
+    <main class="container">
+        <h1>Our Collection</h1>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="img/perfume1.png" alt="Minimalist Perfume Bottle" class="product-img">
+                <h3>Midnight Bloom</h3>
+                <p>Notes: Jasmine, Oud, Amber</p>
+                <span class="price">$120</span>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="img/perfume2.jfif" alt="Minimalist Perfume Bottle" class="product-img">
+                <h3>Oasis Fresh</h3>
+                <p>Notes: Bergamot, Sea Salt, Sage</p>
+                <span class="price">$95</span>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="img/perfume3.jpg" alt="Minimalist Perfume Bottle" class="product-img">
+                <h3>Velvet Wood</h3>
+                <p>Notes: Sandalwood, Vanilla, Musk</p>
+                <span class="price">$110</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Aura Perfumes. All rights reserved.</p>
+        <p>Contact: <a href="mailto:info@kaizenperfumes.com">Email</a> | <a href="https://wa.me">WhatsApp</a></p>
+    </footer>
+</body>
+</html>
